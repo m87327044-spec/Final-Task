@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التكليف النهائي - صفحة بحثية تفاعلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>تطبيقات الحوسبة السحابية في إدارة الأعمال الحديثة</h1>
+        <p class="subtitle">دراسة تحليلية حول التحول الرقمي وكفاءة العمليات التشغيلية</p>
+        
+        <div class="interactive-controls">
+            <button id="welcomeBtn" class="btn primary-btn">اضغط للترحيب</button>
+            <button id="themeBtn" class="btn secondary-btn">تبديل الوضع الليلي / النهاري</button>
+        </div>
+
+        <div id="welcomeMessage" class="welcome-box"></div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>1. مقدمة عن الحوسبة السحابية</h2>
+            <p>
+                تُعد الحوسبة السحابية ركيزة أساسية في البنية التحتية الرقمية للمؤسسات المعاصرة. 
+                فهي تتيح الوصول الفوري والمرن إلى موارد الحوسبة مثل الخوادم وقواعد البيانات والبرمجيات عبر الإنترنت 
+                دون الحاجة إلى استثمارات رأسمالية ضخمة في الأجهزة المادية.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. مقارنة نماذج الخدمات السحابية</h2>
+            <p>يوضح الجدول التالي الفروقات الرئيسية بين نماذج الحوسبة السحابية الثلاثة:</p>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>النموذج</th>
+                            <th>الاختصار</th>
+                            <th>الوظيفة الأساسية</th>
+                            <th>أمثلة شائعة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>البنية التحتية كخدمة</td>
+                            <td>IaaS</td>
+                            <td>توفير خوادم افتراضية ومساحات تخزين وشبكات</td>
+                            <td>AWS EC2, Google Compute Engine</td>
+                        </tr>
+                        <tr>
+                            <td>المنصة كخدمة</td>
+                            <td>PaaS</td>
+                            <td>توفير بيئة متكاملة لتطوير واختبار التطبيقات</td>
+                            <td>Google App Engine, Heroku</td>
+                        </tr>
+                        <tr>
+                            <td>البرمجيات كخدمة</td>
+                            <td>SaaS</td>
+                            <td>تقديم تطبيقات جاهزة للاستخدام المباشر عبر المتصفح</td>
+                            <td>Google Workspace, Microsoft 365</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>3. أبرز مزايا الاعتماد السحابي للشركات</h2>
+            <ul class="features-list">
+                <li><strong>خفض التكاليف التشغيلية:</strong> الدفع حسب الاستخدام الفعلي بدلاً من شراء خوادم باهظة.</li>
+                <li><strong>المرونة وقابلية التوسع:</strong> زيادة أو تقليل الموارد التقنية فوراً حسب ضغط العمل.</li>
+                <li><strong>استمرارية الأعمال:</strong> النسخ الاحتياطي التلقائي وحماية البيانات من الكوارث المحلية.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>إعداد الطالبة: مروة أحمد إسماعيل امين| مقرر تطبيقات الإنترنت والوسائط الإلكترونية</p>
+    </footer>
+
+    <script>
+        const welcomeBtn = document.getElementById('welcomeBtn');
+        const welcomeMessage = document.getElementById('welcomeMessage');
+
+        welcomeBtn.addEventListener('click', function() {
+            welcomeMessage.textContent = "أهلاً ومرحباً بك في صفحتي البحثية! نتمنى لك قراءة ممتعة ومفيدة.";
+            welcomeMessage.style.display = "block";
+        });
+
+        const themeBtn = document.getElementById('themeBtn');
+        themeBtn.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+        });
+    </script>
+
+</body>
+</html>
